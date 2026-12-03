@@ -61,9 +61,6 @@ Candidat.e en Master 2 en mécanique des solides et des structures, avec un int�
 
 Des compétences en calcul de structures et en programmation scientifique (Python) seraient un plus.
 
-En raison de la politique de confidentialité et de protection des données d'Orano, seules les candidatures d'étudiants suivant une formation diplômante en France seront considérées pour ce sujet.
-Les doubles diplômes impliquant une université ou une école située hors de France seront également écartés, pour la même raison.
-
 ## Modalités
 
 Le stage est proposé pour une durée de 5 à 6 mois, sur la période février-août 2027.
